@@ -1,0 +1,6 @@
+---
+description: PR and push strictly target SanHsien/fullstack-security-audit
+alwaysApply: true
+---
+
+本倉庫為 `SanHsien/fullstack-security-audit`。所有 commit、push、PR 與 release 一律僅指向 `SanHsien/fullstack-security-audit`。

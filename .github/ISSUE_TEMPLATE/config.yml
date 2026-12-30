@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 貢獻與開發說明
+    url: https://github.com/SanHsien/fullstack-security-audit/blob/main/CONTRIBUTING.md
+    about: 測試、規則調整與 PR 檢查清單請見此檔。
+  - name: 安全漏洞私下回報
+    url: https://github.com/SanHsien/fullstack-security-audit/security/advisories/new
+    about: 誤放行、金鑰偵測繞過或安全問題請勿開公開 Issue。

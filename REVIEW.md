@@ -13,6 +13,7 @@
 
 ### 已知邊界
 
+- **CodeQL Alert #1/#2（`py/clear-text-logging-sensitive-data`）已核實為誤報（`dismissed: false positive`）**：`main()` 第 456、469 行輸出 `report` JSON 與 `issue` 訊息；逐一核查全部 5 支 `check_*()` 的 `issues.append()`，僅寫入檔名、行號、規則描述與常數環境變數／設定鍵名，絕不包含真實金鑰值或帳密。
 - 本工具為靜態規則檢查，未命中不代表完整安全保證；動態授權驗證須另行於自有隔離環境執行。
 - `check_wrangler_config()` 依賴系統安裝的 `git`（執行 `git check-ignore`）；缺少 `git` 或非 git 工作樹時會誠實回報「無法確認」。
 
